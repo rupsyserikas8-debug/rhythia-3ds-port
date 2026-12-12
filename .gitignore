@@ -1,0 +1,12 @@
+build/
+*.3dsx
+*.cia
+*.elf
+host_tests
+host_tests.exe
+tests/host_tests.exe
+*.o
+*.d
+*.smdh
+build.log
+.freebuff/
